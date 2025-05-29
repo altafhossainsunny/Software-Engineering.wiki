@@ -1,3 +1,8 @@
+# Identification:
+MD ALTAF HOSSAIN SUNNY
+Matrix: AIU22102182
+Subject Name: Requirement Engineering
+
 1.0 Introduction:
 Requirement engineering is the process of identifying, analyzing, documenting and managing the software needs and expectations of the stakeholders. It plays a crucial role for ensuring stakeholders satisfaction, providing foundation for development and providing communication between stakeholders and developers. Besides it also helps to create an economically efficient and quality full system within the time and budget constraints.
 
